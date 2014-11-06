@@ -74,8 +74,7 @@ As shown in Figure [#Architecture_Diagram], XBS application is made up by a set 
 ### 1. A typical application module
 The following screen shot exhibits a typical application logic flow: init some required system components (e.g. authentication process), show user a log on page, it calls 'authentication' module/process to validate user according to user typed credentials. If 'success', it get user type from authentication module and then return to XBS engine. XBS engine, as design, opens corresponding window according to user type. If 'failed', it return 'Exception' outcome with error message to XBS (or you can easily add a UI node to show the message to user.)
 
-<img src="https://xbs-application-development-platform.googlecode.com/svn/wiki/images/auth.png" />
-<img src="https://xbs-application-development-platform.googlecode.com/svn/wiki/images/Main.png" />
+<img src="https://xbs-application-development-platform.googlecode.com/svn/wiki/images/main.png" />
 
 ===2. The 'Auth' module===
 _The following screen shot shows the 'authentication' module of the above application. It's started by 'init' node of the above main module. It, in turn, starts authentication db and ready for two external calls: DoAuth and GetUserInfo. The module is long time process and designed to provide services to other process. It also generate an OUT event when auth db got problem. The event is delivered to other processes as designed._
