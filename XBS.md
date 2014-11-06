@@ -70,9 +70,9 @@ As shown in Figure [#Architecture_Diagram], XBS application is made up by a set 
 ==Architecture Diagram==
 <img src="http://xbs-application-development-platform.googlecode.com/files/xbs%20architecture%20diagram.jpg" />
 
-==Screen Shots==
-===1. A typical application module===
-_The following screen shot exhibits a typical application logic flow: init some required system components (e.g. authentication process), show user a log on page, it calls 'authentication' module/process to validate user according to user typed credentials. If 'success', it get user type from authentication module and then return to XBS engine. XBS engine, as design, opens corresponding window according to user type. If 'failed', it return 'Exception' outcome with error message to XBS (or you can easily add a UI node to show the message to user.)_
+# Screen Shots==
+## 1. A typical application module
+The following screen shot exhibits a typical application logic flow: init some required system components (e.g. authentication process), show user a log on page, it calls 'authentication' module/process to validate user according to user typed credentials. If 'success', it get user type from authentication module and then return to XBS engine. XBS engine, as design, opens corresponding window according to user type. If 'failed', it return 'Exception' outcome with error message to XBS (or you can easily add a UI node to show the message to user.)
 
 <img src="https://xbs-application-development-platform.googlecode.com/svn/wiki/images/Main.png" />
 
