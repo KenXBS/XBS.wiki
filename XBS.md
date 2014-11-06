@@ -98,9 +98,9 @@ _The follow is a screen shot of XBS Admin Console (It self is an web application
 <img src="http://xbs-application-development-platform.googlecode.com/files/xbsadmin_monitor_highlighted.PNG" />
 
 ===Demo: a three-page wizard module===
-<img src="https://xbs-adf.googlecode.com/files/wizard%20demo%20module.PNG" />
+<img src="https://xbs-adf.googlecode.com/files/wizard demo module.PNG" />
 
 ===Screen shot: The 'Main' module of XBS Cluster Management Console===
 _XBS Cluster Management Console itself is a XBS application. The following is the screen shot of its 'main' module._
 
-<img src="https://xbs-application-development-platform.googlecode.com/svn/wiki/images/XBS%20Server%20module.png" />
+<img src="https://xbs-application-development-platform.googlecode.com/svn/wiki/images/XBS Server module.png"/>
