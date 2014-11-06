@@ -79,7 +79,7 @@ https://xbs-application-development-platform.googlecode.com/svn/wiki/images/Main
 ===2. The 'Auth' module===
 _The following screen shot shows the 'authentication' module of the above application. It's started by 'init' node of the above main module. It, in turn, starts authentication db and ready for two external calls: DoAuth and GetUserInfo. The module is long time process and designed to provide services to other process. It also generate an OUT event when auth db got problem. The event is delivered to other processes as designed._
 
-https://xbs-application-development-platform.googlecode.com/svn/wiki/images/auth.png
+<img src="https://xbs-application-development-platform.googlecode.com/svn/wiki/images/auth.png" />
 
 ===3. Connection Configure===
 _The following screen shot depicts the connection configure window. Node's inputs can be configured to be some from last node's outputs, some from module data, or hard-coded value.
