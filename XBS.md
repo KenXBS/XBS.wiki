@@ -67,13 +67,14 @@ As shown in Figure [#Architecture_Diagram], XBS application is made up by a set 
   * <font color="blue">XBS applications are cloud ready,</font> due to XBS provided centralized management capability. XBS run time is good candidate for application cloud hosting. XBS application can be run (wholly or partially) on Cloud, and be managed by application owner from remote.
 
 
-==Architecture Diagram==
+### Architecture Diagram
 <img src="http://xbs-application-development-platform.googlecode.com/files/xbs%20architecture%20diagram.jpg" />
 
-## Screen Shots==
+## Screen Shots
 ### 1. A typical application module
 The following screen shot exhibits a typical application logic flow: init some required system components (e.g. authentication process), show user a log on page, it calls 'authentication' module/process to validate user according to user typed credentials. If 'success', it get user type from authentication module and then return to XBS engine. XBS engine, as design, opens corresponding window according to user type. If 'failed', it return 'Exception' outcome with error message to XBS (or you can easily add a UI node to show the message to user.)
 
+<img src="https://xbs-application-development-platform.googlecode.com/svn/wiki/images/auth.png" />
 <img src="https://xbs-application-development-platform.googlecode.com/svn/wiki/images/Main.png" />
 
 ===2. The 'Auth' module===
