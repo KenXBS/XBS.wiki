@@ -68,13 +68,13 @@ As shown in Figure [#Architecture_Diagram], XBS application is made up by a set 
 
 
 ==Architecture Diagram==
-http://xbs-application-development-platform.googlecode.com/files/xbs%20architecture%20diagram.jpg
+<img src="http://xbs-application-development-platform.googlecode.com/files/xbs%20architecture%20diagram.jpg" />
 
 ==Screen Shots==
 ===1. A typical application module===
 _The following screen shot exhibits a typical application logic flow: init some required system components (e.g. authentication process), show user a log on page, it calls 'authentication' module/process to validate user according to user typed credentials. If 'success', it get user type from authentication module and then return to XBS engine. XBS engine, as design, opens corresponding window according to user type. If 'failed', it return 'Exception' outcome with error message to XBS (or you can easily add a UI node to show the message to user.)_
 
-https://xbs-application-development-platform.googlecode.com/svn/wiki/images/Main.png
+<img src="https://xbs-application-development-platform.googlecode.com/svn/wiki/images/Main.png" />
 
 ===2. The 'Auth' module===
 _The following screen shot shows the 'authentication' module of the above application. It's started by 'init' node of the above main module. It, in turn, starts authentication db and ready for two external calls: DoAuth and GetUserInfo. The module is long time process and designed to provide services to other process. It also generate an OUT event when auth db got problem. The event is delivered to other processes as designed._
@@ -95,22 +95,12 @@ http://xbs-application-development-platform.googlecode.com/files/app%20main%20la
 ===XBS admin console===
 _The follow is a screen shot of XBS Admin Console (It self is an web application developed with XBS framework). On the left panel, it shows the lists of application modules and all the application servers. Each module has a deployment number. If more than 2, means the module is deployed on multiple workers and therefore, it has fail-over and load balancing. If it's "1", the module may become single failure point. The right side of window exhibits the monitor/profile tab. It provides valuable application execution statistics data: the usage of module instance pool, number of calls and average execution time for each module and its nodes, etc._
 
-http://xbs-application-development-platform.googlecode.com/files/xbsadmin_monitor_highlighted.PNG
+<img src="http://xbs-application-development-platform.googlecode.com/files/xbsadmin_monitor_highlighted.PNG" />
 
 ===Demo: a three-page wizard module===
-https://xbs-adf.googlecode.com/files/wizard%20demo%20module.PNG
+<img src="https://xbs-adf.googlecode.com/files/wizard%20demo%20module.PNG" />
 
 ===Screen shot: The 'Main' module of XBS Cluster Management Console===
 _XBS Cluster Management Console itself is a XBS application. The following is the screen shot of its 'main' module._
 
-https://xbs-application-development-platform.googlecode.com/svn/wiki/images/XBS%20Server%20module.png
-
-----
-==Project status==
-_The project is under development ...
-
-_We have released a beta version and welcome interested people to give it a try.
-
-_We also welcome interested developers to join our development team!
-
-_We are looking for investment or partners. 
+<img src="https://xbs-application-development-platform.googlecode.com/svn/wiki/images/XBS%20Server%20module.png" />
