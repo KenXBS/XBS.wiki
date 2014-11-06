@@ -1,5 +1,3 @@
-# XBS
-
 ## Why XBS?
 XBS is a generic software development & execution platform. XBS is a mixed of component-based and process-flow based. Besides the benefits derived from [http://en.wikibooks.org/wiki/Computer_Programming/Component_based_software_development#Impacts_of_CBSD component-base programming] paradigm, using XBS, you can:
  * Visually model application process, by graphically defining component interface, process (and event) flow, process interaction, and process lifetime. 
