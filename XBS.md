@@ -89,7 +89,7 @@ https://xbs-application-development-platform.googlecode.com/svn/wiki/images/Main
 ===2. The 'Auth' module===
 _The following screen shot shows the 'authentication' module of the above application. It's started by 'init' node of the above main module. It, in turn, starts authentication db and ready for two external calls: DoAuth and GetUserInfo. The module is long time process and designed to provide services to other process. It also generate an OUT event when auth db got problem. The event is delivered to other processes as designed._
 
-https://xbs-application-development-platform.googlecode.com/svn/wiki/images/auth.png
+<img src="https://xbs-application-development-platform.googlecode.com/svn/wiki/images/auth.png" width="500" />
 
 ===3. Connection Configure===
 _The following screen shot depicts the connection configure window. Node's inputs can be configured to be some from last node's outputs, some from module data, or hard-coded value.
@@ -97,10 +97,10 @@ _The following screen shot depicts the connection configure window. Node's input
 <img src="https://xbs-application-development-platform.googlecode.com/files/property%20window.PNG" width="500" />
 
 
-===3. App main module in expanded view===
+===4. App main module in expanded view===
 _The following screen shot shows the same application module as the above one, with its login module expanded in-line. That should be convenient for application processes review. _
 
-http://xbs-application-development-platform.googlecode.com/files/app%20main%20large.PNG
+<img src="http://xbs-application-development-platform.googlecode.com/files/app%20main%20large.PNG" width="500" />
 
 ===XBS admin console===
 _The follow is a screen shot of XBS Admin Console (It self is a web application developed with XBS framework). On the left panel, it shows the lists of application modules and all the application servers. Each module has a deployment number. If more than 2, means the module is deployed on multiple workers and therefore, it has fail-over and load balancing. If it's "1", the module may become single failure point. The right side of window exhibits the monitor/profile tab. It provides valuable application execution statistics data: the usage of module instance pool, number of calls and average execution time for each module and its nodes, etc._
